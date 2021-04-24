@@ -15,10 +15,15 @@ dd if=/dev/zero of=/dev/nvme0n1
 restart your system then paste in the terminal commands below,
 
 gunzip -c /home/mod/CosmicMod-2021.img.gz | dd of=/dev/nvme0n1 &&
+
 sleep 1m &&
+
 sync &&
+
 sleep 5m &&
+
 poweroff
+
 For old school sata/usb hdd/ssd use the commands below instead and obviously update the drive letter.
 
 fdisk -l
