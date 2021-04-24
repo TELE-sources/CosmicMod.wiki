@@ -3,6 +3,7 @@ Initial passwords are
 mod: chop7supply7Tie
 
 su - aka root: retail_walnut5Maiden
+
 Update your passwords via the commands below
 
 passwd
