@@ -11,6 +11,7 @@ For new school pcie/nvme ssds use the commands below; make sure to update the dr
 fdisk -l
 
 dd if=/dev/zero of=/dev/nvme0n1
+
 restart your system then paste in the terminal commands below,
 
 gunzip -c /home/mod/CosmicMod-2021.img.gz | dd of=/dev/nvme0n1 &&
@@ -23,10 +24,14 @@ For old school sata/usb hdd/ssd use the commands below instead and obviously upd
 fdisk -l
 
 dd if=/dev/zero of=/dev/sda
+
+
 restart your system or remove and reinsert external ssd/hdd then,
 
 gunzip -c /home/mod/CosmicMod-2021.img.gz | dd of=/dev/sda &&
+
 sync
+
 reboot and enjoy your new system.
 
 See post install page for initial passwords and more information.
