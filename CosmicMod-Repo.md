@@ -9,12 +9,21 @@ vim /etc/portage/package.accept_keywords
 Then
 
 layman -L &&
+
 layman -a cosmicmod &&
+
 layman -S &&
+
 emerge --ask --verbose --sync &&
+
 sleep 1m &&
+
 emerge --ask --verbose --update --deep --newuse --with-bdeps=y @world
+
 sleep 5m &&
+
 emerge --ask --verbose --depclean &&
+
 sleep 1m &&
+
 eclean -d distfiles
