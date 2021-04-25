@@ -35,6 +35,7 @@ restart your system or remove and reinsert external ssd/hdd then,
 
 gunzip -c /home/mod/CosmicMod-2021.img.gz | dd of=/dev/sda &&
 
+
 sync
 
 reboot and enjoy your new system.
